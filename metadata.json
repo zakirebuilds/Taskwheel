@@ -1,0 +1,6 @@
+{
+  "name": "Outspin",
+  "description": "Personal anti-boredom weighted activity roulette to break mindless scrolling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
